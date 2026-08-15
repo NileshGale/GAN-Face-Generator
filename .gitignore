@@ -1,0 +1,61 @@
+# Python / PyTorch
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Datasets & Heavy Assets
+img_align_celeba/
+img_align_celeba
+img_align_celeba/*
+*.zip
+*.tar.gz
+*.7z
+
+# PyTorch Model Checkpoints
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Flask Runtime & Static Cache
+instance/
+static/generated/*.png
+static/generated/*.jpg
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
